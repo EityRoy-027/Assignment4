@@ -1,0 +1,403 @@
+*, p {
+    margin: 0 0 0 0 ;
+    padding: 0 0 0 0;
+
+}
+
+body {
+    /* background-color: red; */
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.navbar {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+    /* align-items: flex-end; */
+    /* background-color: red; */
+    align-items: center;
+    height: 100px;
+}
+
+.navleft {
+    width: 50%;
+    display: flex;
+    /* justify-content: space-evenly; */
+    align-items: center;
+
+}
+
+.navleft img {
+    width: 50px;
+    height: 50px;
+}
+
+
+.navright {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 397px;
+    /* background-color: red; */
+}
+
+.item1, .item2, .item3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    font-family: 'Inter', sans-serif;
+    font-weight: bolder;
+    font-size: 16px;
+
+}
+
+.item1 {
+    width: 123px;
+    height: 52px;
+    background-color: #41ff6a4c;
+
+}
+
+.item2 {
+    width: 106px;
+    height: 52px;
+    background-color: #41ff6a4c;
+
+}
+
+.item3 {
+    width: 127px;
+    height: 52px;
+    background-color: #00A63E;
+    font-weight: bold;
+    color: white;
+}
+
+.item1 img {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+}
+
+.item2 img {
+    width: 24px;
+    height: 24px;
+    margin-left: 10px;
+}
+
+.herosection {
+    width: 100%;
+    height: 239px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: 'Hind Madurai', sans-serif;
+    background: linear-gradient(90deg, #013223 0%, #006747 50%, #013223 100%);
+}
+
+.herosection img {
+    width: 92px;
+    height: 92px;
+}
+
+.herosection .hhead {
+    font-weight: bold;
+    font-size: 40px;
+
+}
+
+.herosection .hpara {
+    font-weight:500;
+    font-size: 20px;
+}
+
+.mainsection {
+    width: 100%;
+    background-color: #f3fff4;
+    /* margin-top: 20px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.submain {
+    width: 95%;
+    display: flex;
+    margin-top: 20px;
+    gap: 20px;
+    /* justify-content: center; */
+    /* align-self: center; */
+
+
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 20px;  
+    width: 80%;
+}
+.card {
+    height: 360px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: rgba(142, 142, 142, 0.15) 1.95px 1.95px 2.6px;
+    border-radius: 12px;
+
+}
+
+
+
+
+
+.icons {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    background-color: #FFE3E2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img {
+    width: 32px;
+    height: 32px;
+}
+
+.head {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.big {
+    font-family: 'Hind Madurai', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.small {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    margin-top: 3px;
+}
+
+.contact {
+    margin-top: 30px;
+}
+.phone {
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.cat {
+    width: 90px;
+    height: 37px;
+    background-color: #F2F2F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9999px;
+    margin-top: 10px;
+}
+
+.cat p{
+    font-family: 'Hind Madurai', sans-serif;
+    font-size: 18px;
+}
+
+.buttons {
+    width: 100%;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    margin-top: 50px;
+}
+
+.buttons button {
+    width: 183px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copy {
+    background-color: white;
+    border: 1px solid #D4D6D5;
+    border-radius: 8px;
+    margin-right: 5px;
+}
+
+.call {
+    background-color: #00A63E;
+    border-radius: 8px;
+    border: none;
+    color: white;
+}
+
+
+
+
+#history {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 12px;
+    min-height: 100vh;
+    align-items: center;
+    
+    /* justify-content: center; */
+}
+
+.heading {
+    display: flex;
+    width: 95%;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.lefty {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+
+}
+
+.righty button {
+    width: 114px;
+    height: 52px;
+    background-color: #00A63E;
+    border-radius: 50px;
+    border: none;
+    color: white;
+}
+
+.his-card {
+    width: 270px;
+    height: 83px;
+    background-color: #FAFAFA;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: 'Inter', sans-serif;
+    margin-bottom: 10px;
+}
+
+.matha {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.callu {
+    font-size: 14px;
+}
+
+.seetime {
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .navleft {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+
+    .navright {
+        flex-direction: row;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .herosection .hhead {
+        font-size: 28px;
+    }
+
+    .herosection .hpara {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .submain {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .cards {
+        width: 100%;
+    }
+
+    .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+        margin-bottom: 20px;
+        margin-right: 0;
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .buttons button {
+        width: 100%;
+        margin-bottom: 10px;
+        margin-right: 0;
+    }
+
+    #history {
+        width: 100%;
+        min-height: auto;
+        margin-top: 20px;
+    }
+
+    .his-card {
+        width: 95%;
+        margin: 0 auto 10px;
+        padding: 10px;
+    }
+}
